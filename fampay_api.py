@@ -45,8 +45,8 @@ _BACKUP_DIR = os.path.join(_STORAGE_DIR, ".fampay_backups")
 
 CONFIG = {
     "fampay_upi": os.environ.get("FAMPAY_UPI_ID", "yrrkumar@fam"),
-    "gmail_email": os.environ.get("GMAIL_EMAIL", "kishunthakur470@gmail.com"),
-    "gmail_app_password": re.sub(r"\s+", "", os.environ.get("GMAIL_APP_PASSWORD", "mkxqtqfousxbjlno")),
+    "gmail_email": os.environ.get("GMAIL_EMAIL", "YOUR FAMPAY LINKE GMAIL"),
+    "gmail_app_password": re.sub(r"\s+", "", os.environ.get("GMAIL_APP_PASSWORD", "YOUR GMAIL APP PASSWORD")),
     "merchant_name": os.environ.get("MERCHANT_NAME", "roshan Thakur"),
     "api_brand": os.environ.get("API_BRAND", "roshan Thakur"),
     "api_key": os.environ.get("FAMPAY_API_KEY", "fp_live_60bf6ac3e8e639a6e5dc7f41b2ce5059"),
