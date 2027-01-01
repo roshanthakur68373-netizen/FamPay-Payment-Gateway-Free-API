@@ -1,0 +1,9 @@
+
+services:
+  - type: web
+    name: fampay-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn fampay_api:app
+    healthCheckPath: /api/health
